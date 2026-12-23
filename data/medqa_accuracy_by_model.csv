@@ -1,0 +1,3 @@
+model,medqa_accuracy_percent
+Flan-PaLM,67.6
+Med-PaLM 2,86.5
